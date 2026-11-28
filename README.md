@@ -1,4 +1,6 @@
-[![Hits](https://hits.sh/github.com/god-of-stories/hits.svg?style=plastic&label=(%EF%BC%BE%E0%BC%8B%E0%BC%8D%EF%BC%BE)%20bites%20.&color=c3d3c0&labelColor=595264)](https://hits.sh/github.com/god-of-stories/hits/)
+<div align=center>
+  
+[![Hits](https://hits.sh/github.com/god-of-stories/hits.svg?style=plastic&label=(%EF%BC%BE%E0%BC%8B%E0%BC%8D%EF%BC%BE)%20bites%20.&color=c3d3c0&labelColor=595264)](https://hits.sh/github.com/god-of-stories/hits/)</div>
 
 <img width="auto" height="auto" alt="ezgif com-optimize 10" src="https://github.com/user-attachments/assets/2462dc7c-ac2f-4f78-854f-0dfc5d482146" />
 
