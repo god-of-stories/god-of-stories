@@ -15,12 +15,15 @@
 | :---: | :---: |
 </div>
 <img width="auto" height="auto" alt="ezgif com-gif-maker (18)" src="https://github.com/user-attachments/assets/8387f31d-b308-4d0d-81b8-74b8aba6e300" />
-<img width="auto" height="auto" alt="ezgif com-optimize 12" src="https://github.com/user-attachments/assets/3151f211-b207-4058-afb4-0cae5619dfee" />
 
-<p align="center">currently a wip . lol ...</p>
+<p align=center
+
+me and my [brother](https://github.com/mydigitalescape) .</p>
+<img width="auto" height="auto" alt="ezgif com-optimize 12" src="https://github.com/user-attachments/assets/3151f211-b207-4058-afb4-0cae5619dfee" />
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=3126fmw2f6cuhyykbxzkfgyn7ize&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b594&bar_color_cover=false">
   </a>
 </p>
+<p align="center">currently a wip . lol ...</p>
