@@ -18,7 +18,7 @@
 
 <p align=center
 
-    $\color{rgb(163,163,163)}{\textsf{✧}}$       $\color{rgb(111,101,129)}{\textsf{me}}$   $\color{rgb(136,174,191)}{\textsf{and}}$   $\color{rgb(195,211,192)}{\textsf{my}}$   [brother](https://github.com/mydigitalescape)  $\color{rgb(163,163,163)}{\textsf{.  ཐི ྐ❤︎ ཋྀ}}$         $\color{rgb(163,163,163)}{\textsf{✧}}$   </p>
+    $\color{rgb(163,163,163)}{\textsf{✧}}$           $\color{rgb(111,101,129)}{\textsf{me}}$   $\color{rgb(136,174,191)}{\textsf{and}}$   $\color{rgb(195,211,192)}{\textsf{my}}$   [brother](https://github.com/mydigitalescape)  $\color{rgb(163,163,163)}{\textsf{.  ཐི ྐ❤︎ ཋྀ}}$             $\color{rgb(163,163,163)}{\textsf{✧}}$   </p>
 <img width="auto" height="auto" alt="ezgif com-optimize 12" src="https://github.com/user-attachments/assets/3151f211-b207-4058-afb4-0cae5619dfee" />
 
 <p align="center">
