@@ -30,7 +30,6 @@
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=3126fmw2f6cuhyykbxzkfgyn7ize&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=c3d3c0&bar_color_cover=false">
   </a>
 </p>
-
 <p align="center"><sub>$\color{rgb(89,89,100)}{\textsf{art credits .}}$</sub></p>
 <p align=center
 
