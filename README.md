@@ -23,9 +23,14 @@
 <img width="auto" height="auto" alt="ezgif com-optimize 12" src="https://github.com/user-attachments/assets/3151f211-b207-4058-afb4-0cae5619dfee" />
 <img width="auto" height="auto" alt="ezgif com-optimize (1)" src="https://github.com/user-attachments/assets/9ba29e63-4292-40d1-a19a-7957db3d68d5" />
 
+<br/>
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=3126fmw2f6cuhyykbxzkfgyn7ize&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b594&bar_color_cover=false">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=3126fmw2f6cuhyykbxzkfgyn7ize&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=c3d3c0&bar_color_cover=false">
   </a>
 </p>
-<p align="center">currently a wip . lol ...</p>
+
+<p align="center"><sub>$\color{rgb(89,89,100)}{\textsf{art credits .}}$</sub></p>
+<p align=center
+
+<sub>[1](https://www.tumblr.com/chateauulobby)   [2](https://x.com/agntofasgrd)   [3](https://www.tumblr.com/everrgreenn12)</sub></p>
