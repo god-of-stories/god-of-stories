@@ -24,6 +24,7 @@
 <img width="auto" height="auto" alt="ezgif com-optimize (1)" src="https://github.com/user-attachments/assets/9ba29e63-4292-40d1-a19a-7957db3d68d5" />
 
 <br/>
+<br/>
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=3126fmw2f6cuhyykbxzkfgyn7ize&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=c3d3c0&bar_color_cover=false">
