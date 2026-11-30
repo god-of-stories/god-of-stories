@@ -21,6 +21,7 @@
 <img width="20" height="20" alt="ezgif com-gif-maker (21)" src="https://github.com/user-attachments/assets/68a20629-eb6e-45b4-a9f4-5f4a96ba8d36" />     $\color{rgb(163,163,163)}{\textsf{✧}}$            $\color{rgb(111,101,129)}{\textsf{me}}$   $\color{rgb(136,174,191)}{\textsf{and}}$   $\color{rgb(195,211,192)}{\textsf{my}}$   [brother](https://github.com/mydigitalescape)  $\color{rgb(163,163,163)}{\textsf{.  ཐི ྐ❤︎ ཋྀ}}$              $\color{rgb(163,163,163)}{\textsf{✧}}$    <img width="20" height="20" alt="ezgif com-gif-maker (22)" src="https://github.com/user-attachments/assets/429388c4-3544-4b44-8fde-6f4c36093f41" />
 </p>
 <img width="auto" height="auto" alt="ezgif com-optimize 12" src="https://github.com/user-attachments/assets/3151f211-b207-4058-afb4-0cae5619dfee" />
+<img width="auto" height="auto" alt="ezgif com-optimize (1)" src="https://github.com/user-attachments/assets/9ba29e63-4292-40d1-a19a-7957db3d68d5" />
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
