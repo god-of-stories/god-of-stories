@@ -33,4 +33,4 @@
 <p align="center"><sub>$\color{rgb(89,89,100)}{\textsf{art credits .}}$</sub></p>
 <p align=center
 
-<sub>[1](https://www.tumblr.com/chateauulobby)   [2](https://x.com/agntofasgrd)   [3](https://www.tumblr.com/everrgreenn12)</sub></p>
+<sub>[1](https://www.tumblr.com/chateauulobby)   [2](https://x.com/agntofasgrd)   [3](https://www.tumblr.com/everrgreenn12)   all graphics are made by me . </sub></p>
